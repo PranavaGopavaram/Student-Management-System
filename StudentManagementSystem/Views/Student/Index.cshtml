@@ -1,0 +1,11 @@
+@model List<StudentManagementSystem.Models.Student>
+
+<h1>Student Details</h1>
+
+@foreach (var student in Model)
+{
+    <p>ID: @student.Id</p>
+    <p>Name: @student.Name</p>
+    <p>Age: @student.Age</p>
+    <p>Course: @student.Course</p>
+}

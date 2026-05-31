@@ -1,0 +1,26 @@
+@model StudentManagementSystem.Models.Student
+
+<h1>Create Student</h1>
+
+<form method="post">
+
+    <label>Name</label>
+    <input asp-for="Name" />
+
+    <br /><br />
+
+    <label>Age</label>
+    <input asp-for="Age" />
+
+    <br /><br />
+
+    <label>Course</label>
+    <input asp-for="Course" />
+
+    <br /><br />
+
+    <button type="submit">
+        Save
+    </button>
+
+</form>
