@@ -1,0 +1,18 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+*.userprefs
+**/Debug/
+**/Release/
+*.DotSettings.user
+packages/
+*.nupkg
+
+## VS Code
+.vscode/
+
+## macOS
+.DS_Store
